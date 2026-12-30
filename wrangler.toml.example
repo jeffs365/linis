@@ -1,0 +1,11 @@
+name = "linis-sync"
+# The landing page, legal pages and optional OTA files. dist/ is the app itself, for native builds only.
+# Copy this file to wrangler.toml and replace database_id with your own Cloudflare D1 database ID.
+# Deploy from this folder so functions/ goes with it: npm run build && npx wrangler pages deploy --branch=main
+pages_build_output_dir = "dist-site"
+compatibility_date = "2025-12-01"
+
+[[d1_databases]]
+binding = "LINIS_DB"
+database_name = "linis-sync"
+database_id = "YOUR_D1_DATABASE_ID"

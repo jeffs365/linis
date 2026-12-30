@@ -1,0 +1,2 @@
+ALTER TABLE households ADD COLUMN revision INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE households ADD COLUMN deleted_at TEXT;

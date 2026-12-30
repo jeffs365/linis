@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Linis | House cleaning and chore planner for iPhone and Android</title>
+  <meta name="description" content="Linis gives you a short list of chores that fits the time you have today. Fall behind and you can start fresh in one tap. No account and no ads." />
+  <meta name="application-name" content="Linis" />
+  <meta name="theme-color" content="#0B6A5D" />
+  <meta name="color-scheme" content="light" />
+  <link rel="canonical" href="https://linis.jeffs.ph/" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preload" href="/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/site.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Linis" />
+  <meta property="og:title" content="Linis | House cleaning and chore planner" />
+  <meta property="og:description" content="A short list of chores that fits the time you have today. For iPhone and Android." />
+  <meta property="og:url" content="https://linis.jeffs.ph/" />
+  <meta property="og:image" content="https://linis.jeffs.ph/img/share.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A house with the Linis app as its front door and a broom beside it" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Linis",
+      "url": "https://linis.jeffs.ph/",
+      "applicationCategory": "LifestyleApplication",
+      "operatingSystem": "iOS, Android",
+      "description": "A house cleaning and chore planner that fits today's list to the time you have."
+    }
+  </script>
+</head>
+<body>
+  <svg width="0" height="0" class="defs" aria-hidden="true">
+    <symbol id="broom" viewBox="0 0 220 620" overflow="visible">
+      <path d="M110 12V400" stroke="#8FE0CC" stroke-width="22" stroke-linecap="round" />
+      <path d="M116 14V400" stroke="#5FC5AE" stroke-width="9" stroke-linecap="round" />
+      <path d="M58 446c0-44 22-68 52-68s52 24 52 68z" fill="#17A08B" />
+      <path d="M110 378c30 0 52 24 52 68h-34c0-34-6-56-18-68z" fill="#0E7C6C" />
+      <path d="M54 440h112l6 20H48z" fill="#0A5A4E" />
+      <path d="M48 460h124c10 52 26 98 44 134-14 12-34 18-52 20-6-12-10-24-13-36-1 14-1 28 1 42-28 4-58 4-86-1 5-14 8-28 9-42-6 14-13 27-22 38-18-4-34-11-47-22 22-38 36-82 42-133z" fill="#FBBF45" />
+      <path d="M128 460h44c10 52 26 98 44 134-14 12-34 18-52 20-6-12-10-24-13-36-1 14-1 28 1 42l-16 1c4-54 2-108-8-161z" fill="#F29F26" />
+    </symbol>
+  </svg>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand"><img src="/linis-icon.webp" alt="" width="36" height="36" />Linis</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#today">Today</a>
+        <a href="#fresh-start">Fresh start</a>
+        <a href="#features">Features</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#get" class="nav-cta">Get the app</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Shown only when someone opens an invite link from the app (/?join=LINIS-…). -->
+    <section id="join" class="join" hidden aria-labelledby="join-title">
+      <div class="container join-inner">
+        <div>
+          <h2 id="join-title">You’re invited to a household</h2>
+          <p>Open Linis on your phone, go to Household, tap “Join Synced Household”, and enter this code.</p>
+        </div>
+        <div class="join-code">
+          <code id="join-key"></code>
+          <button type="button" id="join-copy">Copy code</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>A clean home, ten minutes at a time.</h1>
+          <p class="hero-lead">Linis gives you a short list of chores that fits the time you have today. Miss a few days and you can start fresh in one tap.</p>
+          <!--STORE_BADGES-->
+          <p class="hero-note">No account. No ads. “Linis” is Filipino for “clean”.</p>
+        </div>
+
+        <div class="house">
+          <svg class="frame" viewBox="0 0 620 640" aria-hidden="true">
+            <defs><clipPath id="left"><path d="M0 0H310V640H0z" /></clipPath></defs>
+            <path class="wall" d="M310 88 540 284V640H80V284z" />
+            <g class="chimney"><rect x="128" y="62" width="60" height="170" rx="12" fill="#FFFBF0" /></g>
+            <g class="sides" fill="none" stroke-width="46">
+              <path d="M103 276V660" stroke="#FFFBF0" />
+              <path d="M517 276V660" stroke="#2DB39C" />
+            </g>
+            <g class="roof" fill="none" stroke-width="54" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M44 312 310 84 576 312" stroke="#8FE0CC" />
+              <path d="M44 312 310 84 576 312" stroke="#FFFBF0" clip-path="url(#left)" />
+            </g>
+            <rect class="window" x="279" y="164" width="62" height="62" rx="13" fill="#FBBF45" />
+          </svg>
+          <div class="door">
+            <div class="phone"><div class="phone-body"><div class="screen">
+              <img src="/img/today-light.webp" alt="Linis Today screen: wiping the kitchen counters is done, with three short chores left" width="640" height="1392" />
+            </div></div></div>
+          </div>
+          <svg class="broom" viewBox="0 0 220 620" aria-hidden="true"><use href="#broom" /></svg>
+          <div class="note note-room"><span class="ring" aria-hidden="true">87</span><div><b>Kitchen</b><span>87% clean</span></div></div>
+          <div class="note note-turn"><span class="who" aria-hidden="true">P</span><div><b>Take out trash</b><span>Paolo’s turn</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="today" class="section today">
+      <div class="container">
+        <fieldset class="picker">
+          <legend class="sr-only">Choose how much time you have</legend>
+          <div class="picker-side">
+            <h2>How much time do you have?</h2>
+            <p class="lead">Pick one. Linis fills today’s list to fit, starting with what needs it most. The rest can wait.</p>
+            <div class="times">
+              <label class="time"><input type="radio" name="time" id="t-low" /><b>10 minutes</b><span><i>Two chores: the counters and the trash.</i></span></label>
+              <label class="time"><input type="radio" name="time" id="t-normal" checked /><b>25 minutes</b><span><i>Four chores across three rooms, 23 minutes in all.</i></span></label>
+              <label class="time"><input type="radio" name="time" id="t-deep" /><b>An hour</b><span><i>Six chores, including the stove you’ve been avoiding.</i></span></label>
+            </div>
+          </div>
+          <div class="picker-stage">
+            <div class="phone"><div class="phone-body"><div class="screen">
+              <img class="s-low" src="/img/today-low.webp" alt="Today screen on Low, with two chores" width="640" height="1392" loading="lazy" decoding="async" />
+              <img class="s-normal" src="/img/today-normal.webp" alt="Today screen on Normal, with four chores" width="640" height="1392" loading="lazy" decoding="async" />
+              <img class="s-deep" src="/img/today-deep.webp" alt="Today screen on Deep, with six chores" width="640" height="1392" loading="lazy" decoding="async" />
+            </div></div></div>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <section id="fresh-start" class="section fresh swoop">
+      <div class="container fresh-grid">
+        <div>
+          <h2>The chart on the fridge lasted a week.</h2>
+          <p class="lead">It happens. When you fall behind, Linis lets you clear the whole overdue list and start again with a 10-minute day.</p>
+          <img class="chart" src="/img/chore-chart.webp" alt="A handwritten two-week chore chart. The first week is mostly ticked, the second is nearly empty, and “start again Monday” is crossed out." width="1200" height="900" loading="lazy" decoding="async" />
+          <ul class="points">
+            <li>Snooze overdue chores for three days instead, if you prefer</li>
+            <li>Your stats only count chores you really did</li>
+          </ul>
+        </div>
+        <div class="reset">
+          <div class="phone">
+            <div class="phone-body"><div class="screen">
+              <img src="/img/behind-sheet.webp" alt="Recovery screen saying 15 chores are waiting, with a Forgive and Reset button" width="640" height="1392" loading="lazy" decoding="async" />
+              <div class="wipe"><img src="/img/forgiven.webp" alt="Today screen after the reset, saying all done for today" width="640" height="1392" loading="lazy" decoding="async" /></div>
+              <span class="blade"></span>
+            </div></div>
+            <input type="checkbox" id="reset" class="tap" aria-label="Forgive and reset 15 overdue chores" />
+          </div>
+          <div class="verdict">
+            <p class="before">15 chores overdue. Tap the button.</p>
+            <p class="after">All clear. <label for="reset">Undo</label></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section features swoop flip">
+      <div class="container">
+        <fieldset class="pocket">
+          <legend class="sr-only">Choose a feature to preview</legend>
+          <div class="pocket-head"><h2>The whole house, room by room.</h2></div>
+          <div class="pocket-list">
+            <label class="item"><input type="radio" name="feature" id="f-rooms" checked /><b>Rooms</b><span><i>See how each room is doing. After a big clean, mark the whole room done at once.</i></span></label>
+            <label class="item"><input type="radio" name="feature" id="f-household" /><b>Fair shares</b><span><i>Give a chore to one person or let everyone take turns, then see who has done what.</i></span></label>
+            <label class="item"><input type="radio" name="feature" id="f-timer" /><b>Chore timer</b><span><i>Tap Start and it counts down. A soft chime tells you when to stop.</i></span></label>
+            <label class="item"><input type="radio" name="feature" id="f-steps" /><b>Small steps</b><span><i>Split a bigger job into steps and tick them off as you go.</i></span></label>
+            <label class="item"><input type="radio" name="feature" id="f-editor" /><b>Your schedule</b><span><i>Repeat every few days, or only on set days like Tuesday and Friday.</i></span></label>
+            <label class="item"><input type="radio" name="feature" id="f-presets" /><b>Ready-made homes</b><span><i>Start from a studio, one-bedroom, condo, or family home, then change anything.</i></span></label>
+          </div>
+          <div class="pocket-stage">
+            <div class="phone"><div class="phone-body"><div class="screen">
+              <img class="s-rooms" src="/img/rooms.webp" alt="Rooms screen with the kitchen 87% clean and the bathroom needing attention" width="640" height="1392" loading="lazy" decoding="async" />
+              <img class="s-household" src="/img/household.webp" alt="Household screen showing chores completed by Mia, Paolo, and Ella" width="640" height="1392" loading="lazy" decoding="async" />
+              <img class="s-timer" src="/img/timer.webp" alt="Today screen with a timer running for taking out the trash" width="640" height="1392" loading="lazy" decoding="async" />
+              <img class="s-steps" src="/img/steps.webp" alt="Scrub toilet and sink opened to show its steps" width="640" height="1392" loading="lazy" decoding="async" />
+              <img class="s-editor" src="/img/editor.webp" alt="Edit Chore screen with Tuesday and Friday selected" width="640" height="1392" loading="lazy" decoding="async" />
+              <img class="s-presets" src="/img/presets.webp" alt="Home setup choices from studio to family home" width="640" height="1392" loading="lazy" decoding="async" />
+            </div></div></div>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <section class="section night swoop">
+      <div class="container night-grid">
+        <div class="phone">
+          <div class="phone-body"><div class="screen">
+            <img src="/img/vacation-light.webp" alt="Today screen with Vacation Mode on" width="640" height="1392" loading="lazy" decoding="async" />
+            <div class="wipe"><img src="/img/vacation.webp" alt="The same screen in dark mode" width="640" height="1392" loading="lazy" decoding="async" /></div>
+          </div></div>
+        </div>
+        <div>
+          <h2>Going away? The dust can wait.</h2>
+          <p class="lead">Turn on Vacation Mode and every chore stops where it is, reminders included. Tap Resume when you’re home and carry on from there.</p>
+          <p class="lead">There’s a dark mode too, for the dishes you do at 11 PM.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section privacy">
+      <div class="container privacy-grid">
+        <div>
+          <h2>No sign-up. Just your name.</h2>
+          <p class="lead">Linis asks what to call you so it can say hello. Then you pick your kind of home, and you’re in.</p>
+          <div class="form" aria-hidden="true">
+            <div class="form-old"><span>Email address</span><span>Password</span><span>Confirm password</span><span>6-digit code</span></div>
+            <div class="wipe"><div class="form-new"><b>What should we call you?</b><span>Mia</span></div></div>
+          </div>
+        </div>
+        <dl class="facts">
+          <div><dt>Kept on your phone</dt><dd>Your rooms, chores, and history stay on your device unless you choose to share them. It works offline too.</dd></div>
+          <div><dt>No ads, no tracking</dt><dd>There are no ads in the app, and it doesn’t track what you do.</dd></div>
+          <div><dt>Yours to keep</dt><dd>Save a backup, or export your chore history as a CSV file.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="container faq-grid">
+        <h2>Questions, tidied up</h2>
+        <div>
+          <details open><summary>When can I download Linis?</summary><p><!--STORE_STATUS--></p></details>
+          <details><summary>Is there a web version?</summary><p>No. Linis is an app for iPhone and Android only.</p></details>
+          <details><summary>Can other people at home use it?</summary><p>Yes. Add everyone who lives with you, then give each chore to one person or let it rotate. The Household screen shows how much each person has done.</p></details>
+          <details><summary>What happens if I skip a few days?</summary><p>Overdue chores wait on your list. You can do them, snooze them for three days, or tap Forgive &amp; Reset to clear them and start again with a 10-minute day.</p></details>
+          <details><summary>Will it remind me?</summary><p>Yes. Linis can send one reminder a day, at a time you pick. You can turn it off in Settings.</p></details>
+          <details><summary>How do I delete my data?</summary><p>Open Settings and choose “Reset all local data”. The <a href="/privacy/">privacy policy</a> has the details.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section id="get" class="close swoop">
+      <div class="container">
+        <h2>Start with ten minutes.</h2>
+        <p>Linis is for iPhone and Android.</p>
+        <!--STORE_BADGES-->
+        <div class="sweep" aria-hidden="true"><svg viewBox="0 0 220 620"><use href="#broom" /></svg></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="brand"><img src="/linis-icon.webp" alt="" width="36" height="36" />Linis</span>
+      <div class="footer-links">
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
+        <a href="/support/">Support</a>
+        <a href="mailto:hello@jeffs.ph">hello@jeffs.ph</a>
+        <a href="https://jeffs.ph">Made by Jeff</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/join.js" defer></script>
+</body>
+</html>

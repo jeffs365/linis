@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#F6F5F0" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Linis — Home Cleaning &amp; Chore Schedule</title>
+    <meta
+      name="description"
+      content="Calm, offline-first home cleaning and chore scheduler. Effort-based daily plans, guilt-free Forgive &amp; Reset, Vacation Mode, household fairness, and zero ads."
+    />
+    <script>
+      (function () {
+        try {
+          var mode = localStorage.getItem('linis_theme_mode');
+          var largeText = localStorage.getItem('linis_large_text') === '1';
+          if (!mode || localStorage.getItem('linis_large_text') === null) {
+            var raw = localStorage.getItem('linis_state_v1');
+            if (raw) {
+              var parsed = JSON.parse(raw);
+              if (parsed && parsed.settings) {
+                if (!mode && parsed.settings.theme) {
+                  mode = parsed.settings.theme;
+                }
+                if (localStorage.getItem('linis_large_text') === null && parsed.settings.largeText) {
+                  largeText = true;
+                }
+              }
+            }
+          }
+          var prefersDark =
+            window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var dark = mode === 'dark' || ((!mode || mode === 'system') && prefersDark);
+          if (dark) document.documentElement.classList.add('dark');
+          if (largeText) document.documentElement.classList.add('linis-large-text');
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', dark ? '#0E1A17' : '#F6F5F0');
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
