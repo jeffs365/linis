@@ -2,7 +2,7 @@
 
 *Filipino for "clean"* — A household cleaning planner built with React, TypeScript, Tailwind CSS v4, and Capacitor 9, with optional Cloudflare Pages + D1 household sync.
 
-> **Status:** Released as-is under GPLv3. I'm focusing my active development time on [Our Pet Care](https://ourpetcare.app), so issues and pull requests here are not actively monitored. Feel free to fork, study, and build on it.
+> **Status:** Released as-is under GPLv3. Issues and pull requests are not actively monitored—feel free to fork, study, and build on it.
 
 ## Features
 
@@ -68,4 +68,4 @@ The **Linis** name, app icons, branding assets, and `jeffs.ph` domain references
 
 ---
 
-Built by [Jeff](https://jeffs.ph) · More info: [linis.jeffs.ph](https://linis.jeffs.ph) · Actively building [Our Pet Care](https://ourpetcare.app)
+Built by [Jeff](https://jeffs.ph) · More info: [linis.jeffs.ph](https://linis.jeffs.ph)
